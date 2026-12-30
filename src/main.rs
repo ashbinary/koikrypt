@@ -1,7 +1,7 @@
 use std::{
     error::Error,
     fs::{self, File},
-    io::{BufRead, BufReader, Read},
+    io::Read,
     path::{Path, PathBuf},
 };
 
@@ -278,6 +278,8 @@ fn main() -> Result<(), Box<dyn Error>> {
         );
     }
 
+    println!();
+
     // Single hashed files
     // .plist is an XML file and needs to be handled accordingly.
     // shaders will probably be saved under .txt files
@@ -334,6 +336,10 @@ fn main() -> Result<(), Box<dyn Error>> {
         //     println!("{} wasn't found.", entry);
         //     continue;
         // }
+        print!(
+            "\rIdentifying remaining files... ({}/{})",
+            status.identified, &status.total
+        );
     }
 
     println!(
