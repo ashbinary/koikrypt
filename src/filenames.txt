@@ -4793,3 +4793,14 @@ sound_ckb/se_training_start.ckb
 sound_ckb/se_training_success.ckb
 sound_ckb/se_training_up.ckb
 sound_ckb/se_water.ckb
+extensions/sliderThumb.png
+extensions/sliderProgress.png
+extensions/sliderTrack.png
+images/event_rainbowwing.png
+images/tutorial_img_level5.png
+animations/sac/competition_opening.sam
+particles/Common_Leaf.plist
+shaders/test-shader.fsh
+shaders/replace-color-for-shadow.fsh
+shaders/replace-color-equal-shader.fsh
+shaders/replace-color-eqnot-shader.fsh
